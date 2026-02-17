@@ -1,4 +1,6 @@
 let a = "4"
 
 const b = "Hello"
-console.log(b);
+function Hello(){
+    console.log("hello")
+}
